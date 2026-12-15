@@ -100,6 +100,14 @@ select {
     margin-inline: auto;
 }
 
+#websites,
+#networking,
+#technology-setup,
+#servers-cloud,
+#it-support {
+    scroll-margin-top: 100px;
+}
+
 
 /* =========================================================
    3. HEADER / NAVIGATION
