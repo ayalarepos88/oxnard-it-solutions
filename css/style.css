@@ -533,6 +533,57 @@ select {
     border-color: var(--cyan);
 }
 
+/* =========================================================
+   HERO CONTACT & BILINGUAL SUPPORT
+   ========================================================= */
+
+.hero-contact-info {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+
+    gap: 12px 24px;
+    margin-bottom: 28px;
+}
+
+.hero-phone {
+    display: inline-flex;
+    align-items: center;
+
+    color: var(--blue);
+    font-size: 1rem;
+    font-weight: 800;
+    text-decoration: none;
+
+    transition: color var(--transition);
+}
+
+.hero-phone:hover {
+    color: var(--navy);
+    text-decoration: underline;
+}
+
+.hero-phone:focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+.hero-language {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 9px 15px;
+    border-radius: 50px;
+
+    background: rgba(22, 119, 255, 0.07);
+    border: 1px solid rgba(22, 119, 255, 0.14);
+
+    color: var(--navy);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
 
 /* HERO TRUST POINTS */
 
@@ -1718,6 +1769,34 @@ select {
     color: var(--cyan);
 
     font-weight: 800;
+}
+
+/* FOOTER PHONE & BILINGUAL SUPPORT */
+
+.footer-contact .footer-phone {
+    display: block;
+    width: fit-content;
+
+    margin-top: 14px;
+
+    color: var(--white);
+    font-size: 1rem;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.footer-contact .footer-phone:hover {
+    color: var(--cyan);
+    text-decoration: underline;
+}
+
+.footer-contact .footer-language {
+    margin-top: 5px;
+    margin-bottom: 5px;
+
+    color: #9DB2C2;
+    font-size: 0.78rem;
+    font-weight: 600;
 }
 
 
@@ -6849,6 +6928,57 @@ select {
     font-size: 0.98rem;
 }
 
+/* =========================================================
+   DIRECT CONTACT INFORMATION
+   ========================================================= */
+
+.contact-direct-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 7px;
+    margin-top: 24px;
+}
+
+.contact-direct-label {
+    color: var(--text-soft);
+
+    font-size: 0.68rem;
+    font-weight: 900;
+    letter-spacing: 0.12em;
+}
+
+.contact-direct-phone {
+    color: var(--blue);
+
+    font-size: 1.35rem;
+    font-weight: 800;
+    text-decoration: none;
+
+    transition: color var(--transition);
+}
+
+.contact-direct-phone:hover {
+    color: var(--navy);
+    text-decoration: underline;
+}
+
+.contact-direct-phone:focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+.contact-direct-language {
+    margin: 0;
+
+    color: var(--text-soft);
+
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
 
 /* SERVICE QUICK LIST */
 
@@ -7659,6 +7789,7 @@ select {
 
         text-align: left;
     }
+
 
 
     /* FORM */
