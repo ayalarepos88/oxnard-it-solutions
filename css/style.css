@@ -267,6 +267,32 @@ select {
     background: var(--navy);
 }
 
+/* =========================================================
+   LANGUAGE BAR
+   ========================================================= */
+
+.language-bar {
+    background: #061523;
+    color: #AFC1D0;
+    padding: 6px 0;
+}
+
+.language-bar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+
+    min-height: 26px;
+}
+
+.language-bar .gtranslate_wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.8rem;
+}
+
 
 /* =========================================================
    4. HERO
