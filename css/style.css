@@ -2525,6 +2525,36 @@ select {
         0 0 12px var(--cyan);
 }
 
+/* =========================================================
+   WEBSITE PROCESS HERO DEVICE IMAGE
+   ========================================================= */
+
+.website-devices-visual {
+    min-height: 420px;
+    overflow: visible;
+}
+
+.website-devices-image {
+    display: block;
+    width: 115%;
+    max-width: none;
+    height: auto;
+
+    border-radius: 24px;
+    box-shadow: 0 25px 60px rgba(11, 31, 51, 0.25);
+}
+
+@media (max-width: 900px) {
+    .website-devices-visual {
+        min-height: 0;
+    }
+
+    .website-devices-image {
+        width: 100%;
+        max-width: 650px;
+        margin-inline: auto;
+    }
+}
 
 /* NETWORK RINGS */
 
@@ -2725,6 +2755,436 @@ select {
     font-size: 1.35rem;
 }
 
+/* =========================================================
+   WEBSITE DEVELOPMENT VISUAL SHOWCASE
+   ========================================================= */
+
+.website-showcase-section {
+    padding: 110px 0;
+    background: var(--white);
+}
+
+.website-showcase-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.45fr);
+    align-items: center;
+    gap: 32px;
+}
+
+.website-showcase-content h2 {
+    margin: 18px 0 24px;
+    color: var(--navy);
+
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+}
+
+.website-showcase-content h2 span {
+    display: block;
+    color: var(--blue);
+}
+
+.website-showcase-content p {
+    margin-bottom: 18px;
+    color: var(--text-soft);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.website-showcase-tools {
+    margin-top: 28px;
+    color: var(--blue);
+    font-size: 0.85rem;
+    font-weight: 800;
+}
+
+.website-showcase-visual {
+    overflow: hidden;
+    border-radius: 24px;
+    background: var(--navy);
+    box-shadow: var(--shadow-md);
+}
+
+.website-showcase-visual img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+@media (max-width: 900px) {
+    .website-showcase-section {
+        padding: 70px 0;
+    }
+
+    .website-showcase-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
+/* =========================================================
+   GITHUB & CLIENT OWNERSHIP SHOWCASE
+   ========================================================= */
+
+.website-ownership-section {
+    padding: 110px 0;
+    background: #F0F5FA;
+}
+
+.website-ownership-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.8fr);
+    align-items: center;
+    gap: 40px;
+}
+
+.website-ownership-visual {
+    overflow: hidden;
+    border-radius: 24px;
+    background: var(--navy);
+    box-shadow: var(--shadow-md);
+}
+
+.website-ownership-visual img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.website-ownership-content h2 {
+    margin: 18px 0 24px;
+    color: var(--navy);
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+}
+
+.website-ownership-content h2 span {
+    display: block;
+    color: var(--blue);
+}
+
+.website-ownership-content p {
+    margin-bottom: 18px;
+    color: var(--text-soft);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.website-ownership-highlight {
+    margin-top: 28px;
+    color: var(--blue);
+    font-size: 0.85rem;
+    font-weight: 800;
+    line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+    .website-ownership-section {
+        padding: 70px 0;
+    }
+
+    .website-ownership-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
+/* =========================================================
+   DOMAINS & WEBSITE SECURITY SHOWCASE
+   ========================================================= */
+
+.website-security-section {
+    padding: 110px 0;
+    background: var(--white);
+}
+
+.website-security-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.45fr);
+    align-items: center;
+    gap: 32px;
+}
+
+.website-security-content h2 {
+    margin: 18px 0 24px;
+    color: var(--navy);
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+}
+
+.website-security-content h2 span {
+    display: block;
+    color: var(--blue);
+}
+
+.website-security-content p {
+    margin-bottom: 18px;
+    color: var(--text-soft);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.website-security-highlight {
+    margin-top: 28px;
+    color: var(--blue);
+    font-size: 0.85rem;
+    font-weight: 800;
+    line-height: 1.7;
+}
+
+.website-security-visual {
+    overflow: hidden;
+    border-radius: 24px;
+    background: var(--navy);
+    box-shadow: var(--shadow-md);
+}
+
+.website-security-visual img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+@media (max-width: 900px) {
+    .website-security-section {
+        padding: 70px 0;
+    }
+
+    .website-security-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
+/* =========================================================
+   WEBSITE HOSTING & MAINTENANCE SHOWCASE
+   ========================================================= */
+
+.website-hosting-section {
+    padding: 110px 0;
+    background: #F0F5FA;
+}
+
+.website-hosting-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.8fr);
+    align-items: center;
+    gap: 40px;
+}
+
+.website-hosting-visual {
+    overflow: hidden;
+    border-radius: 24px;
+    background: var(--navy);
+    box-shadow: var(--shadow-md);
+}
+
+.website-hosting-visual img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.website-hosting-content h2 {
+    margin: 18px 0 24px;
+    color: var(--navy);
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+}
+
+.website-hosting-content h2 span {
+    display: block;
+    color: var(--blue);
+}
+
+.website-hosting-content p {
+    margin-bottom: 18px;
+    color: var(--text-soft);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.website-hosting-highlight {
+    margin-top: 28px;
+    color: var(--blue);
+    font-size: 0.85rem;
+    font-weight: 800;
+    line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+    .website-hosting-section {
+        padding: 70px 0;
+    }
+
+    .website-hosting-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
+/* =========================================================
+   RECENT WEBSITE PROJECTS
+   ========================================================= */
+
+.website-projects-section {
+    padding: 110px 0;
+    background: var(--white);
+}
+
+.website-project-feature {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr);
+    align-items: center;
+    gap: 48px;
+    margin-top: 55px;
+}
+
+.website-project-image {
+    overflow: hidden;
+    border-radius: 24px;
+    background: var(--off-white);
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border);
+}
+
+.website-project-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.website-project-content h3 {
+    margin: 16px 0 8px;
+    color: var(--navy);
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    line-height: 1.2;
+}
+
+.website-project-category {
+    color: var(--blue);
+    font-size: 0.88rem;
+    font-weight: 800;
+}
+
+.website-project-content > p:not(.website-project-category) {
+    margin-top: 18px;
+    color: var(--text-soft);
+    font-size: 0.98rem;
+    line-height: 1.8;
+}
+
+.website-project-highlights {
+    margin: 26px 0;
+    color: var(--blue);
+    font-size: 0.84rem;
+    font-weight: 800;
+    line-height: 1.8;
+}
+
+.website-project-link {
+    display: inline-flex;
+    align-items: center;
+    color: var(--blue);
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.website-project-link:hover {
+    color: var(--navy);
+    text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+    .website-projects-section {
+        padding: 70px 0;
+    }
+
+    .website-project-feature {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
+/* =========================================================
+   WEBSITE DEVELOPMENT FINAL CTA
+   ========================================================= */
+
+.website-final-cta {
+    padding: 105px 0;
+
+    background:
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(32, 196, 217, 0.15),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #0B1F33,
+            #10425E
+        );
+
+    text-align: center;
+}
+
+.website-final-cta-inner {
+    max-width: 800px;
+    margin-inline: auto;
+}
+
+.website-final-cta-label {
+    display: block;
+    margin-bottom: 18px;
+
+    color: var(--cyan);
+    font-size: 0.76rem;
+    font-weight: 900;
+    letter-spacing: 0.14em;
+}
+
+.website-final-cta h2 {
+    color: var(--white);
+    font-size: clamp(2rem, 4vw, 3.3rem);
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+}
+
+.website-final-cta h2 span {
+    display: block;
+    color: var(--cyan);
+}
+
+.website-final-cta p {
+    max-width: 620px;
+    margin: 24px auto 30px;
+
+    color: #BBD0DD;
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.website-final-cta .btn-primary {
+    min-height: 56px;
+}
+
+.website-final-cta-note {
+    margin-top: 20px;
+    color: #9DB2C2;
+    font-size: 0.82rem;
+}
+
+@media (max-width: 600px) {
+    .website-final-cta {
+        padding: 75px 0;
+    }
+}
+
 
 /* =========================================================
    21. SERVICE DETAIL SECTIONS
@@ -2895,6 +3355,35 @@ select {
             var(--blue),
             var(--cyan)
         );
+}
+
+/* WEBSITE DEVELOPMENT PROCESS LINK */
+
+.website-process-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    margin-top: 8px;
+    margin-bottom: 28px;
+
+    color: var(--blue);
+    font-size: 0.9rem;
+    font-weight: 800;
+    text-decoration: none;
+
+    transition: color var(--transition);
+}
+
+.website-process-link:hover {
+    color: var(--navy);
+    text-decoration: underline;
+}
+
+.website-process-link:focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 4px;
+    border-radius: 4px;
 }
 
 
