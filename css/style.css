@@ -2556,6 +2556,310 @@ select {
     }
 }
 
+/* =========================================================
+   NETWORKING PROCESS HERO
+   ========================================================= */
+
+.networking-hero-visual {
+    min-height: 420px;
+}
+
+.networking-hero-image {
+    display: block;
+    width: 100%;
+    height: auto;
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 25px 60px rgba(11, 31, 51, 0.25);
+}
+
+@media (max-width: 900px) {
+    .networking-hero-visual {
+        min-height: 0;
+    }
+
+    .networking-hero-image {
+        max-width: 650px;
+        margin-inline: auto;
+    }
+}
+
+/* =========================================================
+   NETWORK DESIGN & PLANNING SHOWCASE
+   ========================================================= */
+
+.network-design-section {
+    padding: 110px 0;
+    background: var(--white);
+    scroll-margin-top: 100px;
+}
+
+.network-design-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 38px;
+    margin-top: 52px;
+}
+
+.network-design-item {
+    min-width: 0;
+}
+
+.network-design-image {
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    background: #F0F5FA;
+    box-shadow: var(--shadow-md);
+}
+
+.network-design-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.network-design-content {
+    padding: 25px 5px 0;
+}
+
+.network-design-content h3 {
+    margin: 12px 0 15px;
+    color: var(--navy);
+    font-size: clamp(1.4rem, 2vw, 1.85rem);
+    line-height: 1.2;
+}
+
+.network-design-content p {
+    color: var(--text-soft);
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+.network-design-disclaimer {
+    margin-top: 35px;
+    color: var(--text-soft);
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+    .network-design-section {
+        padding: 70px 0;
+    }
+
+    .network-design-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+}
+
+/* =========================================================
+   BUSINESS WI-FI & COVERAGE SHOWCASE
+   ========================================================= */
+
+.network-wifi-section {
+    padding: 110px 0;
+    background: #F0F5FA;
+}
+
+.network-wifi-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.35fr);
+    align-items: center;
+    gap: 40px;
+}
+
+.network-wifi-content h2 {
+    margin: 18px 0 24px;
+    color: var(--navy);
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+}
+
+.network-wifi-content h2 span {
+    display: block;
+    color: var(--blue);
+}
+
+.network-wifi-content p {
+    margin-bottom: 18px;
+    color: var(--text-soft);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.network-wifi-highlight {
+    margin-top: 28px;
+    color: var(--blue);
+    font-size: 0.85rem;
+    font-weight: 800;
+    line-height: 1.7;
+}
+
+.network-wifi-visual {
+    overflow: hidden;
+    border-radius: 24px;
+    background: var(--navy);
+    box-shadow: var(--shadow-md);
+}
+
+.network-wifi-visual img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+@media (max-width: 900px) {
+    .network-wifi-section {
+        padding: 70px 0;
+    }
+
+    .network-wifi-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
+/* =========================================================
+   NETWORK EQUIPMENT & SECURITY SHOWCASE
+   ========================================================= */
+
+.network-security-section {
+    padding: 110px 0;
+    background: var(--white);
+}
+
+.network-security-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+    align-items: center;
+    gap: 40px;
+}
+
+.network-security-visual {
+    overflow: hidden;
+    border-radius: 24px;
+    background: var(--navy);
+    box-shadow: var(--shadow-md);
+}
+
+.network-security-visual img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.network-security-content h2 {
+    margin: 18px 0 24px;
+    color: var(--navy);
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+}
+
+.network-security-content h2 span {
+    display: block;
+    color: var(--blue);
+}
+
+.network-security-content p {
+    margin-bottom: 18px;
+    color: var(--text-soft);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.network-security-highlight {
+    margin-top: 28px;
+    color: var(--blue);
+    font-size: 0.85rem;
+    font-weight: 800;
+    line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+    .network-security-section {
+        padding: 70px 0;
+    }
+
+    .network-security-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
+/* =========================================================
+   NETWORK TROUBLESHOOTING & DOCUMENTATION
+   ========================================================= */
+
+.network-troubleshooting-section {
+    padding: 110px 0;
+    background: #F0F5FA;
+}
+
+.network-troubleshooting-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.35fr);
+    align-items: center;
+    gap: 40px;
+}
+
+.network-troubleshooting-content h2 {
+    margin: 18px 0 24px;
+    color: var(--navy);
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+}
+
+.network-troubleshooting-content h2 span {
+    display: block;
+    color: var(--blue);
+}
+
+.network-troubleshooting-content p {
+    margin-bottom: 18px;
+    color: var(--text-soft);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.network-troubleshooting-highlight {
+    margin-top: 28px;
+    color: var(--blue);
+    font-size: 0.85rem;
+    font-weight: 800;
+    line-height: 1.7;
+}
+
+.network-troubleshooting-visual {
+    overflow: hidden;
+    border-radius: 24px;
+    background: var(--navy);
+    box-shadow: var(--shadow-md);
+}
+
+.network-troubleshooting-visual img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+@media (max-width: 900px) {
+    .network-troubleshooting-section {
+        padding: 70px 0;
+    }
+
+    .network-troubleshooting-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
 /* NETWORK RINGS */
 
 .services-visual-ring {
