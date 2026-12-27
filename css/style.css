@@ -2860,6 +2860,309 @@ select {
     }
 }
 
+/* =========================================================
+   TECHNOLOGY SETUP HERO
+   ========================================================= */
+
+.technology-hero-visual {
+    min-height: 420px;
+}
+
+.technology-hero-image {
+    display: block;
+    width: 100%;
+    height: auto;
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 25px 60px rgba(11, 31, 51, 0.25);
+}
+
+@media (max-width: 900px) {
+    .technology-hero-visual {
+        min-height: 0;
+    }
+
+    .technology-hero-image {
+        max-width: 650px;
+        margin-inline: auto;
+    }
+}
+
+/* =========================================================
+   TECHNOLOGY SETUP - COMPUTERS & WORKSTATIONS
+   ========================================================= */
+
+.technology-workstations-section {
+    padding: 110px 0;
+    background: var(--white);
+    scroll-margin-top: 100px;
+}
+
+.technology-workstations-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.35fr);
+    align-items: center;
+    gap: 40px;
+}
+
+.technology-workstations-content h2 {
+    margin: 18px 0 24px;
+    color: var(--navy);
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+}
+
+.technology-workstations-content h2 span {
+    display: block;
+    color: var(--blue);
+}
+
+.technology-workstations-content p {
+    margin-bottom: 18px;
+    color: var(--text-soft);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.technology-workstations-highlight {
+    margin-top: 28px;
+    color: var(--blue);
+    font-size: 0.85rem;
+    font-weight: 800;
+    line-height: 1.7;
+}
+
+.technology-workstations-visual {
+    overflow: hidden;
+    border-radius: 24px;
+    background: var(--navy);
+    box-shadow: var(--shadow-md);
+}
+
+.technology-workstations-visual img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+@media (max-width: 900px) {
+    .technology-workstations-section {
+        padding: 70px 0;
+    }
+
+    .technology-workstations-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
+/* =========================================================
+   TECHNOLOGY SETUP - PRINTERS & SHARED RESOURCES
+   ========================================================= */
+
+.technology-printers-section {
+    padding: 110px 0;
+    background: #F0F5FA;
+}
+
+.technology-printers-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+    align-items: center;
+    gap: 40px;
+}
+
+.technology-printers-visual {
+    overflow: hidden;
+    border-radius: 24px;
+    background: var(--navy);
+    box-shadow: var(--shadow-md);
+}
+
+.technology-printers-visual img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.technology-printers-content h2 {
+    margin: 18px 0 24px;
+    color: var(--navy);
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+}
+
+.technology-printers-content h2 span {
+    display: block;
+    color: var(--blue);
+}
+
+.technology-printers-content p {
+    margin-bottom: 18px;
+    color: var(--text-soft);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.technology-printers-highlight {
+    margin-top: 28px;
+    color: var(--blue);
+    font-size: 0.85rem;
+    font-weight: 800;
+    line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+    .technology-printers-section {
+        padding: 70px 0;
+    }
+
+    .technology-printers-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
+/* =========================================================
+   TECHNOLOGY SETUP - ACCOUNTS, SOFTWARE & SECURITY
+   ========================================================= */
+
+.technology-accounts-section {
+    padding: 110px 0;
+    background: var(--white);
+}
+
+.technology-accounts-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.35fr);
+    align-items: center;
+    gap: 40px;
+}
+
+.technology-accounts-content h2 {
+    margin: 18px 0 24px;
+    color: var(--navy);
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+}
+
+.technology-accounts-content h2 span {
+    display: block;
+    color: var(--blue);
+}
+
+.technology-accounts-content p {
+    margin-bottom: 18px;
+    color: var(--text-soft);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.technology-accounts-highlight {
+    margin-top: 28px;
+    color: var(--blue);
+    font-size: 0.85rem;
+    font-weight: 800;
+    line-height: 1.7;
+}
+
+.technology-accounts-visual {
+    overflow: hidden;
+    border-radius: 24px;
+    background: var(--navy);
+    box-shadow: var(--shadow-md);
+}
+
+.technology-accounts-visual img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+@media (max-width: 900px) {
+    .technology-accounts-section {
+        padding: 70px 0;
+    }
+
+    .technology-accounts-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
+/* =========================================================
+   TECHNOLOGY SETUP - FINAL CHECKS & DOCUMENTATION
+   ========================================================= */
+
+.technology-handoff-section {
+    padding: 110px 0;
+    background: #F0F5FA;
+}
+
+.technology-handoff-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+    align-items: center;
+    gap: 40px;
+}
+
+.technology-handoff-visual {
+    overflow: hidden;
+    border-radius: 24px;
+    background: var(--navy);
+    box-shadow: var(--shadow-md);
+}
+
+.technology-handoff-visual img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.technology-handoff-content h2 {
+    margin: 18px 0 24px;
+    color: var(--navy);
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+}
+
+.technology-handoff-content h2 span {
+    display: block;
+    color: var(--blue);
+}
+
+.technology-handoff-content p {
+    margin-bottom: 18px;
+    color: var(--text-soft);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.technology-handoff-highlight {
+    margin-top: 28px;
+    color: var(--blue);
+    font-size: 0.85rem;
+    font-weight: 800;
+    line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+    .technology-handoff-section {
+        padding: 70px 0;
+    }
+
+    .technology-handoff-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
 /* NETWORK RINGS */
 
 .services-visual-ring {
