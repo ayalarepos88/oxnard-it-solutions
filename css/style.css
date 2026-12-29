@@ -4323,6 +4323,27 @@ select {
     border-radius: 4px;
 }
 
+/* =========================================================
+   SERVERS & CLOUD PROCESS LINK
+   ========================================================= */
+
+.cloud-service-section .website-process-link {
+    color: #73E4EF;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.cloud-service-section .website-process-link:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+.cloud-service-section .website-process-link:focus-visible {
+    outline: 2px solid #73E4EF;
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
 
 /* =========================================================
    22. SERVICE PRICING ROW
