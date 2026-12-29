@@ -3163,6 +3163,336 @@ select {
     }
 }
 
+/* =========================================================
+   SERVERS & CLOUD PROCESS HERO
+   ========================================================= */
+
+.cloud-process-hero-visual {
+    min-height: 420px;
+}
+
+.cloud-process-hero-image {
+    display: block;
+    width: 100%;
+    height: auto;
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 25px 60px rgba(11, 31, 51, 0.25);
+}
+
+@media (max-width: 900px) {
+    .cloud-process-hero-visual {
+        min-height: 0;
+    }
+
+    .cloud-process-hero-image {
+        max-width: 650px;
+        margin-inline: auto;
+    }
+}
+
+/* =========================================================
+   OITS CLOUD INFRASTRUCTURE BLUEPRINTS
+   ========================================================= */
+
+.cloud-blueprints-section {
+    padding: 110px 0;
+    background: var(--white);
+    scroll-margin-top: 100px;
+}
+
+.cloud-blueprint-row {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.35fr);
+    align-items: center;
+    gap: 45px;
+    margin-top: 75px;
+}
+
+.cloud-blueprint-reverse .cloud-blueprint-content {
+    order: 2;
+}
+
+.cloud-blueprint-reverse .cloud-blueprint-visual {
+    order: 1;
+}
+
+.cloud-blueprint-content h3 {
+    margin: 18px 0 24px;
+    color: var(--navy);
+    font-size: clamp(1.8rem, 3vw, 2.7rem);
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+}
+
+.cloud-blueprint-content h3 span {
+    display: block;
+    color: var(--blue);
+}
+
+.cloud-blueprint-content p {
+    margin-bottom: 18px;
+    color: var(--text-soft);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.cloud-blueprint-highlight {
+    margin-top: 26px;
+    color: var(--blue);
+    font-size: 0.85rem;
+    font-weight: 800;
+    line-height: 1.7;
+}
+
+.cloud-blueprint-visual {
+    overflow: hidden;
+    padding: 16px;
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    background: #F0F5FA;
+    box-shadow: var(--shadow-md);
+}
+
+.cloud-blueprint-visual img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.cloud-blueprint-note {
+    max-width: 800px;
+    margin: 55px auto 0;
+    color: var(--text-soft);
+    font-size: 0.82rem;
+    line-height: 1.7;
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+    .cloud-blueprints-section {
+        padding: 70px 0;
+    }
+
+    .cloud-blueprint-row {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin-top: 55px;
+    }
+
+    .cloud-blueprint-reverse .cloud-blueprint-content,
+    .cloud-blueprint-reverse .cloud-blueprint-visual {
+        order: initial;
+    }
+}
+
+/* =========================================================
+   CENTRALIZED LINUX FILE SERVICES
+   ========================================================= */
+
+.cloud-files-section {
+    padding: 110px 0;
+    background: #F0F5FA;
+}
+
+.cloud-files-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.35fr);
+    align-items: center;
+    gap: 40px;
+}
+
+.cloud-files-content h2 {
+    margin: 18px 0 24px;
+    color: var(--navy);
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+}
+
+.cloud-files-content h2 span {
+    display: block;
+    color: var(--blue);
+}
+
+.cloud-files-content p {
+    margin-bottom: 18px;
+    color: var(--text-soft);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.cloud-files-highlight {
+    margin-top: 28px;
+    color: var(--blue);
+    font-size: 0.85rem;
+    font-weight: 800;
+    line-height: 1.7;
+}
+
+.cloud-files-visual {
+    overflow: hidden;
+    border-radius: 24px;
+    background: var(--navy);
+    box-shadow: var(--shadow-md);
+}
+
+.cloud-files-visual img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+@media (max-width: 900px) {
+    .cloud-files-section {
+        padding: 70px 0;
+    }
+
+    .cloud-files-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
+/* =========================================================
+   CLOUD BACKUPS, MONITORING & RECOVERY
+   ========================================================= */
+
+.cloud-recovery-section {
+    padding: 110px 0;
+    background: var(--white);
+}
+
+.cloud-recovery-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+    align-items: center;
+    gap: 40px;
+}
+
+.cloud-recovery-visual {
+    overflow: hidden;
+    border-radius: 24px;
+    background: var(--navy);
+    box-shadow: var(--shadow-md);
+}
+
+.cloud-recovery-visual img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.cloud-recovery-content h2 {
+    margin: 18px 0 24px;
+    color: var(--navy);
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+}
+
+.cloud-recovery-content h2 span {
+    display: block;
+    color: var(--blue);
+}
+
+.cloud-recovery-content p {
+    margin-bottom: 18px;
+    color: var(--text-soft);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.cloud-recovery-highlight {
+    margin-top: 28px;
+    color: var(--blue);
+    font-size: 0.85rem;
+    font-weight: 800;
+    line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+    .cloud-recovery-section {
+        padding: 70px 0;
+    }
+
+    .cloud-recovery-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
+/* =========================================================
+   SECURE CLOUD CONNECTIVITY & MANAGEMENT
+   ========================================================= */
+
+.cloud-management-section {
+    padding: 110px 0;
+    background: #F0F5FA;
+}
+
+.cloud-management-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.35fr);
+    align-items: center;
+    gap: 40px;
+}
+
+.cloud-management-content h2 {
+    margin: 18px 0 24px;
+    color: var(--navy);
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+}
+
+.cloud-management-content h2 span {
+    display: block;
+    color: var(--blue);
+}
+
+.cloud-management-content p {
+    margin-bottom: 18px;
+    color: var(--text-soft);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.cloud-management-highlight {
+    margin-top: 28px;
+    color: var(--blue);
+    font-size: 0.85rem;
+    font-weight: 800;
+    line-height: 1.7;
+}
+
+.cloud-management-visual {
+    overflow: hidden;
+    border-radius: 24px;
+    background: var(--navy);
+    box-shadow: var(--shadow-md);
+}
+
+.cloud-management-visual img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+@media (max-width: 900px) {
+    .cloud-management-section {
+        padding: 70px 0;
+    }
+
+    .cloud-management-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
 /* NETWORK RINGS */
 
 .services-visual-ring {
